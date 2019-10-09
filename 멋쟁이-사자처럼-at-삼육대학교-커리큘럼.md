@@ -1,15 +1,15 @@
-# 멋쟁이 사자처럼 at 삼육대학교 7기 커리큘럼
+## 멋쟁이 사자처럼 at 삼육대학교 7기 커리큘럼
 
-## 1. html&CSS
-
-
-## 2. Python
+### 1. html&CSS
 
 
-## 3. Django
+### 2. Python
 
 
-## 4. Javascript
+### 3. Django
 
 
-## 5. react
+### 4. Javascript
+
+
+### 5. react
